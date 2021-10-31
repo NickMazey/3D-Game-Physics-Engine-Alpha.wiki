@@ -84,7 +84,7 @@ Using bounding boxes for collision
 
 ### Cons:
 
-- Runs in the JVM, rather than on base hardware, slowing it down somewhat
+- Runs in the JVM, rather than on base hardware, slowing it down somewhat (although future patches can speed it up)
 
 - Not particularly interesting to learn in
 
