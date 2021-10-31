@@ -6,6 +6,7 @@ Something Counter-Strike / VALORANT like in nature, in that:
 - There are guns
 - Characters have 3 dimensions of motion (x,y,z)
 - Characters have friction and gravity with surfaces
+- There is collision between physics objects
 
 
 # Notes:
