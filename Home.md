@@ -12,7 +12,7 @@ Furthermore, it gives me clear avenues that I can take the project down in the f
 
 ## Why do this Project?
 
-As someone who enjoys playing games and programming, I have always been interested in the idea of making a game / game engine. The key inspiration for this project however were several videos I saw on YouTube earlier in the year talking about Quake III's hacky Fast Inverse Square Root algorithm.
+As someone who enjoys playing games and programming, I have always been interested in the idea of making a game / game engine. The key inspiration for this project however were several videos I saw on YouTube earlier in the year talking about [Quake III's hacky Fast Inverse Square Root algorithm](https://www.youtube.com/watch?v=p8u_k2LIZyo) and its comical comments.
 
 This project, while initially challenging, also presents opportunities for further experimentation / exploration of concepts. 
 
@@ -27,7 +27,7 @@ I am planning on using several tools built into GitHub to manage this project, n
 
 I am planning on using these tools to follow an agile-like style of development, with 1-4 week long sprints for my development and clear milestones for what I am aiming to achieve.
 
-In addition, I plan on creating "developer diaries" in the style of Paradox Interactive's developer diaries that they make for their games as I think it would be a useful skill to learn.
+In addition, I plan on creating "developer diaries" in the style of [Paradox Interactive's developer diaries](https://forum.paradoxplaza.com/forum/developer-diaries/) that they make for their games as I think it would be a useful skill to learn.
 
 ## Plan 
 
