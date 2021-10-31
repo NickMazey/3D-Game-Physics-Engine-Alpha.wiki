@@ -27,7 +27,8 @@ I am planning on using several tools built into GitHub to manage this project, n
 
 I am planning on using these tools to follow an agile-like style of development, with 1-4 week long sprints for my development and clear milestones for what I am aiming to achieve.
 
-In addition, I plan on creating "developer diaries" in the style of [Paradox Interactive's developer diaries](https://forum.paradoxplaza.com/forum/developer-diaries/) that they make for their games as I think it would be a useful skill to learn.
+In addition, I plan on creating Developer Diaries in the style of [Paradox Interactive's developer diaries](https://forum.paradoxplaza.com/forum/developer-diaries/) that they make for their games as I think it would be a useful skill to learn.
+These Developer Diaries will be completed at the end of each sprint as a capstone to summarise everything that was achieved over the sprint.
 
 ## Plan 
 
