@@ -36,3 +36,55 @@ Using bounding boxes for collision
 [space partitioning to speed up physics](https://en.wikipedia.org/wiki/Binary_space_partitioning)
 
 [ray casting for bullets](https://en.wikipedia.org/wiki/Point_in_polygon#Ray_casting_algorithm)
+
+# Potential Tools / Languages:
+
+***
+
+## Requirements:
+
+- Languages need to support rendering in the future and be reasonably fast.
+
+## C++
+
+### Pros:
+
+- Fast
+
+- Runs directly on hardware
+
+- Very large amount of available information on how to use
+
+- Pretty interesting
+
+- Can be compiled for any desktop platform
+
+- Has libraries for what I'd need in future
+
+### Cons:
+
+- needs manual memory management
+
+
+## Java
+
+### Pros:
+
+- I am familiar with Java
+
+- Large support base for development
+
+- Large amount of packages available
+
+- Good exception handling
+
+- Automatic memory management
+
+- Can be compiled for any desktop platform
+
+### Cons:
+
+- Runs in the JVM, rather than on base hardware, slowing it down somewhat
+
+- Not particularly interesting to learn in
+
