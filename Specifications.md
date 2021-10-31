@@ -37,7 +37,7 @@ Using bounding boxes for collision
 
 [ray casting for bullets](https://en.wikipedia.org/wiki/Point_in_polygon#Ray_casting_algorithm)
 
-# Potential Tools / Languages:
+# Potential Languages:
 
 ***
 
@@ -86,5 +86,10 @@ Using bounding boxes for collision
 
 - Runs in the JVM, rather than on base hardware, slowing it down somewhat (although future patches can speed it up)
 
-- Not particularly interesting to learn in
+## Language Choice:
+
+For this project, I've chosen to use C++. This is because the language is very fast and I find learning about it interesting.
+I'm also going to use Microsoft's Visual Studio Code as it is a very popular IDE and I am familiar with it.
+
+
 
