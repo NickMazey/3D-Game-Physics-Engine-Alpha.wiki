@@ -91,5 +91,67 @@ Using bounding boxes for collision
 For this project, I've chosen to use C++. This is because the language is very fast and I find learning about it interesting.
 I'm also going to use Microsoft's Visual Studio Code as it is a very popular IDE and I am familiar with it.
 
+# Initial System Architecture:
+
+***
+
+Initially, the system architecture will be comprised of the following components:
+
+- Server
+- World
+- Entities
+
+## Server
+
+### What:
+
+The server will be responsible for handling the running of the game engine.
+
+### How: 
+
+The server will achieve this through handling the execution of each tick, updating the world as it goes.
+
+### Variables:
+
+TickRate - int - specifies the number of ticks (per second) the world should be running at.
+World - World - the game world that the server is responsible for managing
+
+### Methods:
+
+Main - Runs the game engine
+
+## World
+
+### What:
+
+The world will be responsible for managing all of the objects in the game.
+
+### How: 
+
+The world will achieve this by storing all of the objects in the game and applying their physics.
+
+### Variables:
+
+Objects - BSPTree? - collection of all of the entities the game is working with at a given time.
+
+
+### Methods:
+
+doTick - performs an engine tick on each of the objects
+
+## Entity
+
+### What:
+
+
+### How: 
+
+
+### Variables:
+
+
+### Methods:
+
+
 
 
