@@ -1,5 +1,7 @@
 # Research:
 
+***
+
 ## Game inspiration:
 
 Something Counter-Strike / VALORANT like in nature, in that:
