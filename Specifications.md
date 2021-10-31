@@ -1,4 +1,6 @@
-# Game inspiration:
+# Research:
+
+## Game inspiration:
 
 Something Counter-Strike / VALORANT like in nature, in that:
 
@@ -9,7 +11,7 @@ Something Counter-Strike / VALORANT like in nature, in that:
 - There is collision between physics objects
 
 
-# Notes:
+## Notes:
 
 
 objects have 3 dimensional positions (x,y,z)
