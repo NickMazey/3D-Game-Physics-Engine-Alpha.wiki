@@ -10,23 +10,23 @@ Something Counter-Strike / VALORANT like in nature, in that:
 
 # Notes:
 
-Using bounding boxes for collision
 
 objects have 3 dimensional positions (x,y,z)
 
 engine works using "ticks" (starting with 20/sec)
-acts as a "physics server", physics should be untied to framerate
+- acts as a "physics server", physics should be untied to framerate
 
 
-separate models for rendering and collision
 
-vectors to represent motion
-acceleration for these vectors in the form of:
-- vertical : gravity
-- horizontal : friction 
+vectors to represent motion 
+- acceleration for these vectors in the form of:
+- - vertical : gravity
+- - horizontal : friction 
 
-disabled physics on inactive objects
-have physics-less objects
+Using bounding boxes for collision
+- separate models for rendering and collision
+- disabled physics on inactive objects
+- have physics-less objects
 
 [space partitioning to speed up physics](https://en.wikipedia.org/wiki/Binary_space_partitioning)
 
