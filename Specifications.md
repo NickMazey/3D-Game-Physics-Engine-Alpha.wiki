@@ -97,9 +97,11 @@ I'm also going to use Microsoft's Visual Studio Code as it is a very popular IDE
 
 Initially, the system architecture will be comprised of the following components:
 
-- Server
-- World
-- Entities
+- [Server](#Server)
+- [World](#World)
+- [Entities](#Entity)
+- [Controller](#Controller)
+- [Renderer](#Renderer)
 
 ## Server
 
@@ -196,13 +198,12 @@ doLook(x,y,z) - void - update the x,y, and z look co-ordinates by x,y, and z
 isColliding(other) - boolean - check whether or not this entity is colliding with another entity
 
 
-
-## Controller (interface)
+## Controller
 
 
 ### What:
 
-A means of controlling entities in the game world
+An interface for creating controllers to update entities in the game world
 
 ### How: 
 
@@ -221,12 +222,12 @@ updateEntityLook(x,y,z) - void - updates the entity's look vector
 
 
 
-## Renderer (interface)
+## Renderer
 
 
 ### What:
 
-Responsible for rendering the game world
+An interface for creating a renderer for the game world
 
 ### How: 
 
