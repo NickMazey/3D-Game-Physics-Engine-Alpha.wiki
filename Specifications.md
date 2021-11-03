@@ -125,7 +125,7 @@ The server will achieve this through handling the execution of each tick, updati
 
 ### Methods:
 
-- Main() - void - Runs the game engine
+- main() - int - Runs the game engine
 
 
 
