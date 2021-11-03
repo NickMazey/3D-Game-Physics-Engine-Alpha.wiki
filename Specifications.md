@@ -104,6 +104,8 @@ Initially, the system architecture will be comprised of the following components
 - [Controller](#Controller)
 - [Renderer](#Renderer)
 
+**Note:** I have removed the methods such as getX() as they are implicit and would clutter the list
+
 ## Server
 
 ### What:
@@ -141,12 +143,13 @@ The world will achieve this by storing all of the objects in the game and applyi
 ### Variables:
 
 - Objects - BSPTree? - collection of all of the entities the game is working with at a given time.
+- gravity - int - default gravity of this world
 
 
 ### Methods:
 
 - doTick() - void - performs an engine tick on each of the objects
-- validatePositions() - void - checks all of the objects in the world are in valid positions
+- validatePositions() - void - checks all of the objects in the world are in valid positions and updates them to be valid
 
 
 
@@ -171,6 +174,9 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 
 
 - physics - boolean - do physics apply to this entity
+
+- gravity - int - gravity of this entity, requires physics
+- friction - float - coefficient of friction for entities colliding with this entity, requires physics
 
 - solid - boolean - can this object collide with other objects
 
@@ -199,6 +205,8 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 - setPosRelativeTo(entity, x,y,z) - sets the position of this entity relative to the position of another entity + x,y, and z respectively 
 
 - isColliding(other) - boolean - check whether or not this entity is colliding with another entity
+
+- wouldCollide(other,x,y,z) - boolean - check whether or not this entity would collide with another entity after x,y, and z have been applied
 
 
 
