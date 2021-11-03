@@ -100,6 +100,7 @@ Initially, the system architecture will be comprised of the following components
 - [Server](#Server)
 - [World](#World)
 - [Entities](#Entity)
+- [Projectile Lanchers](#ProjectileLauncher)
 - [Controller](#Controller)
 - [Renderer](#Renderer)
 
@@ -191,11 +192,40 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 
 ### Methods:
 
-- doMove(x,y,z) - void - update the x,y, and z co-ordinates by x,y, and z and set vector to 0
+- doMove(x,y,z) - void - update the x,y, and z co-ordinates by x,y, and z
 
 - doLook(x,y,z) - void - update the x,y, and z look co-ordinates by x,y, and z
 
+- setPosRelativeTo(entity, x,y,z) - sets the position of this entity relative to the position of another entity + x,y, and z respectively 
+
 - isColliding(other) - boolean - check whether or not this entity is colliding with another entity
+
+
+
+## ProjectileLauncher
+
+### What:
+
+an extension of entity that is capable of launching projectiles
+
+### How:
+
+Is the child of another entity and can create an entity with a velocity or cast a ray in a direction
+
+### Variables:
+
+- <Inherited from Entity>
+- isHitScan - boolean - whether this should cast a ray or create an entity
+- projectile - Entity - the projectile this projectile launcher should create, null if hitscan
+
+### Methods: 
+
+- Fire - void - "fires" the projectile or casts the ray for this launcher
+- findFirstCollision(world) - entity - lists the first entity that the ray would collide with, requires hitscan
+- findCollisions(world) - list(entity) - lists the entities that the ray would pass through, requires hitscan 
+
+
+
 
 
 ## Controller
