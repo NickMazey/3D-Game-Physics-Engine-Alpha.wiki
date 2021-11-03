@@ -118,7 +118,10 @@ World - World - the game world that the server is responsible for managing
 
 ### Methods:
 
-Main - Runs the game engine
+Main() - void - Runs the game engine
+
+
+
 
 ## World
 
@@ -137,7 +140,9 @@ Objects - BSPTree? - collection of all of the entities the game is working with 
 
 ### Methods:
 
-doTick - performs an engine tick on each of the objects
+doTick() - void - performs an engine tick on each of the objects
+
+
 
 ## Entity
 
@@ -155,19 +160,58 @@ x - int - x position of entity
 y - int - y position of entity
 z - int - z position of entity
 
+coordVector - list - values to update the x,y, and z co-ordinates by
+
+
+physics - boolean - do physics apply to this entity
+
+solid - boolean - can this object collide with other objects
+
 lookX - int - x co-ordinate the entity is looking at
 lookY - int - y co-ordinate the entity is looking at
 lookZ - int - z co-ordinate the entity is looking at
 fov - int - the number of degrees of this entity's field of view
 
+lookVector - list - values to update the x,y, and z look co-ordinates by
+
+
 width - int - width of hitbox (x)
 height - int - height of hitbox (y)
 depth - int - depth of hitbox (z)
+
 chlidren - list(entity) - list of all child entities (entities that move with the entity) 
 
+ghosts - list(entity) - list of entities that this entity cannot collide with
 
 ### Methods:
 
+doMove(x,y,z) - void - update the x,y, and z co-ordinates by x,y, and z and set vector to 0
 
-doMove
+doLook(x,y,z) - void - update the x,y, and z look co-ordinates by x,y, and z
+
+isColliding(other) - boolean - check whether or not this entity is colliding with another entity
+
+
+
+## Controller (interface)
+
+
+### What:
+
+A means of controlling entities in the game world
+
+### How: 
+
+has an entity that it points to that it can update the vector of
+
+### Variables:
+
+entity - Entity - the entity that is being controlled by this controller
+
+### Methods:
+
+updateEntity(x,y,z) - void - updates the entity's movement vector
+
+updateEntityLook(x,y,z) - void - updates the entity's look vector
+
 
