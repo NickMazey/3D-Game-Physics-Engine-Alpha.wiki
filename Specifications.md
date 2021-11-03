@@ -142,16 +142,32 @@ doTick - performs an engine tick on each of the objects
 ## Entity
 
 ### What:
-
+Represents a "thing" in the game world.
 
 ### How: 
 
+Entities have a co-ordinate position (x,y,z) and hitbox that defines their position in 3D space.
+
 
 ### Variables:
+
+x - int - x position of entity
+y - int - y position of entity
+z - int - z position of entity
+
+lookX - int - x co-ordinate the entity is looking at
+lookY - int - y co-ordinate the entity is looking at
+lookZ - int - z co-ordinate the entity is looking at
+fov - int - the number of degrees of this entity's field of view
+
+width - int - width of hitbox (x)
+height - int - height of hitbox (y)
+depth - int - depth of hitbox (z)
+chlidren - list(entity) - list of all child entities (entities that move with the entity) 
 
 
 ### Methods:
 
 
-
+doMove
 
