@@ -109,12 +109,14 @@ The server will be responsible for handling the running of the game engine.
 
 ### How: 
 
-The server will achieve this through handling the execution of each tick, updating the world as it goes.
+The server will achieve this through handling the execution of each tick, updating the world as it goes. It achieves this by running the doTick method in the world, then "sleeping" until the next tick. It also is responsible for updating the renderer after each tick.
 
 ### Variables:
 
 TickRate - int - specifies the number of ticks (per second) the world should be running at.
 World - World - the game world that the server is responsible for managing
+renderer - Renderer - the renderer that the engine is using 
+
 
 ### Methods:
 
@@ -141,6 +143,8 @@ Objects - BSPTree? - collection of all of the entities the game is working with 
 ### Methods:
 
 doTick() - void - performs an engine tick on each of the objects
+validatePositions() - void - checks all of the objects in the world are in valid positions
+
 
 
 
@@ -214,4 +218,25 @@ updateEntity(x,y,z) - void - updates the entity's movement vector
 
 updateEntityLook(x,y,z) - void - updates the entity's look vector
 
+
+
+
+## Renderer (interface)
+
+
+### What:
+
+Responsible for rendering the game world
+
+### How: 
+
+How it renders objects is outside of the scope at this stage and depends on the implementation.
+
+### Variables:
+
+world - World - a pointer to the world to render
+
+### Methods:
+
+updateWorld(world) - void - updates the stored world to the given world
 
