@@ -38,7 +38,7 @@ The plan at the moment is:
 
 - Acquire tools (IDEs, compilers etc) needed for carrying out the project
 
-- Code the engine, without any GUI or renderer
+- Code the engine, without any GUI or complex renderer
 
 ## Future Work
 
