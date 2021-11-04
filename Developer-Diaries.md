@@ -1,4 +1,4 @@
-# Developer Diary 0 : Initial
+# Developer Diary 0 : Project Setup
 
 Notes:
 
