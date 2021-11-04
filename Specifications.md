@@ -89,7 +89,7 @@ Using bounding boxes for collision
 ## Language Choice:
 
 For this project, I've chosen to use C++. This is because the language is very fast and I find learning about it interesting.
-I'm also going to use Microsoft's Visual Studio Code as it is a very popular IDE and I am familiar with it. [Install guide](https://code.visualstudio.com/docs/languages/cpp) 
+I'm also going to use Microsoft's Visual Studio Code as it is a very popular IDE and I am familiar with it. [Install guide](https://code.visualstudio.com/docs/languages/cpp). I also plan on using [Google's C++ styling guide](https://google.github.io/styleguide/cppguide.html) as I want to have practice following a style guide.
 
 # Initial System Architecture:
 
