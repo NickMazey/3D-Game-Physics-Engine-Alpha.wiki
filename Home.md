@@ -5,10 +5,11 @@ This page serves as a brief outline for how the project is going to be conducted
 
 ## What is this Project?
 
-This project is a 3D game engine that I am working on. Initially, this engine will be entirely physics based and will not have any rendering support initially.
+This project is a 3D game engine that I am working on. Initially, this engine will be entirely physics based and will not have any complex rendering support.
 
-I chose to avoid rendering to start as, without rendering, the scope of the project is reasonably limited.
+I chose to avoid complex rendering to start as, without complex rendering, the scope of the project is reasonably limited.
 Furthermore, it gives me clear avenues that I can take the project down in the future should I choose to develop it further.
+I do need to create some form of renderer, however, as without it I have no way of visualising what the engine is doing.
 
 ## Why do this Project?
 
