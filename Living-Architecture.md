@@ -1,1 +1,187 @@
-Filler atm
+## Components:
+- [Server](#Server)
+- [World](#World)
+- [Entities](#Entity)
+- [Projectile Lanchers](#ProjectileLauncher)
+- [Controller](#Controller)
+- [Renderer](#Renderer)
+
+**Note:** I have removed the methods such as getX() as they are implicit and would clutter the list
+
+## Server
+
+### What:
+
+The server will be responsible for handling the running of the game engine.
+
+### How: 
+
+The server will achieve this through handling the execution of each tick, updating the world as it goes. It achieves this by running the doTick method in the world, then "sleeping" until the next tick. It also is responsible for updating the renderer after each tick.
+
+### Variables:
+
+- TickRate - int - specifies the number of ticks (per second) the world should be running at.
+- World - World - the game world that the server is responsible for managing
+- renderer - Renderer - the renderer that the engine is using 
+
+
+### Methods:
+
+- main() - int - Runs the game engine
+
+
+
+
+## World
+
+### What:
+
+The world will be responsible for managing all of the objects in the game.
+
+### How: 
+
+The world will achieve this by storing all of the objects in the game and applying their physics.
+
+### Variables:
+
+- Objects - BSPTree? - collection of all of the entities the game is working with at a given time.
+- gravity - int - default gravity of this world
+
+
+### Methods:
+
+- doTick() - void - performs an engine tick on each of the objects
+- validatePositions() - void - checks all of the objects in the world are in valid positions and updates them to be valid
+
+
+
+
+## Entity
+
+### What:
+Represents a "thing" in the game world.
+
+### How: 
+
+Entities have a co-ordinate position (x,y,z) and hitbox that defines their position in 3D space.
+
+
+### Variables:
+
+- x - int - x position of entity
+- y - int - y position of entity
+- z - int - z position of entity
+
+- coordVector - list - values to update the x,y, and z co-ordinates by
+
+
+- physics - boolean - do physics apply to this entity
+
+- gravity - int - gravity of this entity, requires physics
+- friction - float - coefficient of friction for entities colliding with this entity, requires physics
+
+- solid - boolean - can this object collide with other objects
+
+- lookAngX - int - angle to rotate look direction by in the x axis ([updated](#8-11-21))
+- lookAngY - int - angle to rotate look direction by in the y axis ([updated](#8-11-21))
+- fov - int - the number of degrees of this entity's field of view
+
+- lookVector - list - values to update the x and y look angles by
+
+
+- width - int - width of hitbox (x)
+- height - int - height of hitbox (y)
+- depth - int - depth of hitbox (z)
+
+- chlidren - list(entity) - list of all child entities (entities that move with the entity) 
+
+- ghosts - list(entity) - list of entities that this entity cannot collide with
+
+### Methods:
+
+- doMove(x,y,z) - void - update the x,y, and z co-ordinates by x,y, and z
+
+- doLook(x,y) - void - update the x and y look angles by x and y ([updated](#8-11-21))
+
+- setPosRelativeTo(entity, x,y,z) - sets the position of this entity relative to the position of another entity + x,y, and z respectively 
+
+- isColliding(other) - boolean - check whether or not this entity is colliding with another entity
+
+- wouldCollide(other,x,y,z) - boolean - check whether or not this entity would collide with another entity after x,y, and z have been applied
+
+
+
+## ProjectileLauncher
+
+### What:
+
+an extension of entity that is capable of launching projectiles
+
+### How:
+
+Is the child of another entity and can create an entity with a velocity or cast a ray in a direction
+
+### Variables:
+
+- <Inherited from Entity>
+- isHitScan - boolean - whether this should cast a ray or create an entity
+- projectile - Entity - the projectile this projectile launcher should create, null if hitscan
+
+### Methods: 
+
+- Fire - void - "fires" the projectile or casts the ray for this launcher
+- findFirstCollision(world) - entity - lists the first entity that the ray would collide with, requires hitscan
+- findCollisions(world) - list(entity) - lists the entities that the ray would pass through, requires hitscan 
+
+
+
+
+
+## Controller
+
+[Useful](https://docs.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-getasynckeystate)
+
+### What:
+
+An interface for creating controllers to update entities in the game world
+
+### How: 
+
+has an entity that it points to that it can update the vector of
+
+### Variables:
+
+- entity - Entity - the entity that is being controlled by this controller
+
+### Methods:
+
+- updateEntity(x,y,z) - void - updates the entity's movement vector
+
+- updateEntityLook(x,y,z) - void - updates the entity's look vector
+
+
+
+
+## Renderer
+
+
+### What:
+
+An interface for creating a renderer for the game world
+
+### How: 
+
+How it renders objects is outside of the scope at this stage and depends on the implementation.
+
+### Variables:
+
+- world - World - a pointer to the world to render
+
+### Methods:
+
+- updateWorld(world) - void - updates the stored world to the given world
+
+# Architecture updates
+
+## 8-11-21
+- use x angle and y angle instead of look x,y,z 
