@@ -1,4 +1,5 @@
 # Developer Diary 0 : Project Setup
+_5/11/21_
 
 Hello and welcome to the first developer diary for the game engine. In this diary I'm going to discuss the process of scoping out and setting up this project.
 
