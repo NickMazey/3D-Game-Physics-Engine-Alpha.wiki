@@ -180,9 +180,9 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 
 - solid - boolean - can this object collide with other objects
 
-- lookX - int - x co-ordinate the entity is looking at
-- lookY - int - y co-ordinate the entity is looking at
-- lookZ - int - z co-ordinate the entity is looking at
+- lookX - int - x co-ordinate the entity is looking at ([updated](8/11/21))
+- lookY - int - y co-ordinate the entity is looking at ([updated](8/11/21))
+- lookZ - int - z co-ordinate the entity is looking at ([updated](8/11/21))
 - fov - int - the number of degrees of this entity's field of view
 
 - lookVector - list - values to update the x,y, and z look co-ordinates by
@@ -200,7 +200,7 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 
 - doMove(x,y,z) - void - update the x,y, and z co-ordinates by x,y, and z
 
-- doLook(x,y,z) - void - update the x,y, and z look co-ordinates by x,y, and z
+- doLook(x,y,z) - void - update the x,y, and z look co-ordinates by x,y, and z ([updated](8/11/21))
 
 - setPosRelativeTo(entity, x,y,z) - sets the position of this entity relative to the position of another entity + x,y, and z respectively 
 
@@ -280,3 +280,7 @@ How it renders objects is outside of the scope at this stage and depends on the 
 
 - updateWorld(world) - void - updates the stored world to the given world
 
+# Architecture updates
+
+## 8/11/21
+- use x angle and y angle instead of look x,y,z 
