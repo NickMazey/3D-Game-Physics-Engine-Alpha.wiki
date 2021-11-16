@@ -82,8 +82,8 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 
 - solid - boolean - can this object collide with other objects
 
-- lookAngX - int - angle to rotate look direction by in the x axis ([updated](#8-11-21))
-- lookAngY - int - angle to rotate look direction by in the y axis ([updated](#8-11-21))
+- lookAngX - double - angle to rotate look direction by in the x axis (updated [1](#8-11-21)[2](#16-11-21))
+- lookAngY - double - angle to rotate look direction by in the y axis (updated [1](#8-11-21)[2](#16-11-21))
 - fov - int - the number of degrees of this entity's field of view
 
 - lookVector - list - values to update the x and y look angles by
@@ -96,6 +96,8 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 - chlidren - list(entity) - list of all child entities (entities that move with the entity) 
 
 - ghosts - list(entity) - list of entities that this entity cannot collide with
+
+- dependent - list(entity) - list of entities that depend on this entity. (updated [1](#16-11-21))
 
 ### Methods:
 
@@ -185,3 +187,7 @@ How it renders objects is outside of the scope at this stage and depends on the 
 
 ## 8-11-21
 - use x angle and y angle instead of look x,y,z 
+
+## 16-11-21
+- change lookang x and y to doubles
+- added dependents list to entity
