@@ -2,7 +2,7 @@
 - [Server](#Server)
 - [World](#World)
 - [Entities](#Entity)
-- [Projectile Lanchers](#ProjectileLauncher)
+- [Projectile Launchers](#ProjectileLauncher)
 - [Controller](#Controller)
 - [Renderer](#Renderer)
 
@@ -93,7 +93,7 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 - height - int - height of hitbox (y)
 - depth - int - depth of hitbox (z)
 
-- chlidren - list(entity) - list of all child entities (entities that move with the entity) 
+- chlidren - map(entity, offset) - map from child entities (entities that move with the entity) to their offsets (updated [1](#16-11-21))
 
 - ghosts - list(entity) - list of entities that this entity cannot collide with
 
@@ -191,3 +191,4 @@ How it renders objects is outside of the scope at this stage and depends on the 
 ## 16-11-21
 - change lookang x and y to doubles
 - added dependents list to entity
+- changed children to map with offsets
