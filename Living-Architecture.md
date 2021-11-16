@@ -82,8 +82,8 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 
 - solid - boolean - can this object collide with other objects
 
-- lookAngX - double - angle to rotate look direction by in the x axis (updated [1](#8-11-21)[2](#16-11-21))
-- lookAngY - double - angle to rotate look direction by in the y axis (updated [1](#8-11-21)[2](#16-11-21))
+- lookAngX - double - angle to rotate look direction by in the x axis (updated [1](#8-11-21),[2](#16-11-21))
+- lookAngY - double - angle to rotate look direction by in the y axis (updated [1](#8-11-21),[2](#16-11-21))
 - fov - int - the number of degrees of this entity's field of view
 
 - lookVector - list - values to update the x and y look angles by
