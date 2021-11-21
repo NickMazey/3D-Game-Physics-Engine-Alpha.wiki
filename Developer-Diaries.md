@@ -1,3 +1,17 @@
+# Developer Diary 1 : Entity Part 1
+_22/11/21_
+
+Hello again! It's been a couple of weeks, so that must mean it's time for another developer diary. In this diary, I'm going to discuss the entity component of the engine and the progress that has been made on it so far.
+
+## Entities
+
+In this game engine, entities are the baseline unit for everything the player sees and interacts with. Whether that be the player themselves, projectiles, equipment or even terrain, all of these objects will be represented by entities. These entities all have coordinates in 3D space, width, height, depth, rotation, movement and rotation vectors, entities they can't collide with (ghosts), entities that move with them (children), friction and gravity.
+
+## Progress
+
+At the moment, entities have most of the above functionality but are missing physics and proper collision with rotation.
+
+
 # Developer Diary 0 : Project Setup
 _5/11/21_
 
