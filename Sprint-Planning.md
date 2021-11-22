@@ -1,3 +1,31 @@
+# Sprint 2:
+
+What do I need to do to finish the entity and projectile launcher?
+
+1. Finish the base entity class
+- Write all tests for the entity class (entity_test.cc)
+- Write all methods for the entity class (entity.cc)
+- Ensure significant code coverage (need to add code coverage)
+- Figure out where to put health
+
+2. Write the projectile launcher class
+- Figure out how it's going to work with rays and launching entities
+- Write the tests for rays and launching entities (projectilelauncher_test.cc)
+- Write all methods for projectile launcher (projectilelauncher.h + projectilelauncher.cc)
+
+Ok, so let's put these in an order of importance.
+
+1. Finish base entity class
+- 1. Add code coverage to tests
+- 2. Figure out how to implement health
+- 3. Write all tests for the entity class in entity_test
+- 4. Write all methods for the entity class in entity (cc and h)
+
+2. Write the projectile launcher class
+- 1. Get a concrete understanding on how it's going to work
+- 2. Write tests for how it should work in projectilelauncher_test
+- 3. Write all methods for the projectile launcher class in projectilelauncher (c and h)
+
 # Sprint 1:
 
 What are the minimum components for each component?
