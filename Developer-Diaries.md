@@ -9,8 +9,16 @@ In this game engine, entities are the baseline unit for everything the player se
 
 ## Progress
 
-At the moment, entities have most of the above functionality but are missing physics and proper collision with rotation.
+<p align="center"> <img src = "https://github.com/NickMazey/3D-Game-Physics-Engine-Alpha/blob/main/diary_images/diary_1/diary1im0.png" /> </p>
+<p align ="center"><i>Diagram of an entity. red = width, blue = height, yellow = depth</i></p>
 
+At the moment, entities are implemented is with their x,y, and z co-ordinates pointing to their centre as opposed to being in a corner. This implementation has the benefits of having rotation of the entity to be done with its x,y, and z co-ordinates as fixed points, making rotating entities easier. This also makes re-sizing entities easier as moving the x,y, and z co-ordinates is done by adding or removing to each co-ordinate half of the change in size.
+
+## Actions
+
+As part of developing the entity, [I've made some changes to the workflow from the last diary](https://github.com/NickMazey/3D-Game-Physics-Engine-Alpha/blob/main/.github/workflows/c-cpp.yml) and [written some tests](https://github.com/NickMazey/3D-Game-Physics-Engine-Alpha/blob/main/test/entityTest/entity_test.cc). At the moment, [there are 117 tests being run with each commit](https://github.com/NickMazey/3D-Game-Physics-Engine-Alpha/runs/4280790527?check_suite_focus=true), testing (most) of the functionality of the entity component to ensure it does what it needs to. For these tests, I chose to use (googletest)[https://github.com/google/googletest] as it is a clean, straightforward and well documented testing suite similar to JUnit, which I'm familiar with.
+
+That's all for this sprint's developer diary! It was a bit more light on content than I would've liked, but gives a decent follow up from the first diary. For the next sprint, I'll be working on finishing the entity component and improving unit testing. Thanks for reading, and I hope to see you again in the next diary!
 
 # Developer Diary 0 : Project Setup
 _5/11/21_
