@@ -71,6 +71,7 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 - x - int - x position of entity
 - y - int - y position of entity
 - z - int - z position of entity
+- hp - int - the health points of an entity ([1](#30-11-21))
 
 - coordVector - list - values to update the x,y, and z co-ordinates by
 
@@ -196,3 +197,6 @@ How it renders objects is outside of the scope at this stage and depends on the 
 
 ## 29-11-21
 - added passesThrough method to entity
+
+## 30-11-21
+- added hp variable to entity
