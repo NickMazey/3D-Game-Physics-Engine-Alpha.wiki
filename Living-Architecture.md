@@ -111,6 +111,7 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 
 - wouldCollide(other,x,y,z) - boolean - check whether or not this entity would collide with another entity after x,y, and z have been applied
 
+- passesThrough(other,x,y,z) - boolean - check whether or not this entity would pass through another entity after x,y, and z have been applied (updated [1](#29-11-21))
 
 
 ## ProjectileLauncher
@@ -192,3 +193,6 @@ How it renders objects is outside of the scope at this stage and depends on the 
 - change lookang x and y to doubles
 - added dependents list to entity
 - changed children to map with offsets
+
+## 29-11-21
+- added passesThrough method to entity
