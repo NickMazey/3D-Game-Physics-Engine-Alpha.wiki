@@ -106,6 +106,8 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 
 - doLook(x,y) - void - update the x and y look angles by x and y ([updated](#8-11-21))
 
+-distToOther{X,Y,Z}(other) - int - distance between this entity and another ([updated](#15-12-21))
+
 - setPosRelativeTo(entity, x,y,z) - sets the position of this entity relative to the position of another entity + x,y, and z respectively 
 
 - isColliding(other) - boolean - check whether or not this entity is colliding with another entity
@@ -200,3 +202,6 @@ How it renders objects is outside of the scope at this stage and depends on the 
 
 ## 30-11-21
 - added hp variable to entity
+
+## 15-12-21
+- added distance to method to entity
