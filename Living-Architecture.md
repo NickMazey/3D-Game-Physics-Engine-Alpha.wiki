@@ -106,7 +106,7 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 
 - doLook(x,y) - void - update the x and y look angles by x and y ([updated](#8-11-21))
 
--distToOther{X,Y,Z}(other) - int - distance between this entity and another ([updated](#15-12-21))
+- distToOther{X,Y,Z}(other) - int - distance between this entity and another ([updated](#15-12-21))
 
 - setPosRelativeTo(entity, x,y,z) - sets the position of this entity relative to the position of another entity + x,y, and z respectively 
 
