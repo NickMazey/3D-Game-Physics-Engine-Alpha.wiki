@@ -129,7 +129,7 @@ Is the child of another entity and can create an entity with a velocity or cast 
 
 ### Variables:
 
-- <Inherited from Entity>
+- (Inherited from Entity)
 - ammo - int - The amount of ammo this launcher has
 - magazineSize - int - The size of one magazine for this launcher
 - loadedAmmo - int - The amount of ammo in the magazine for this launcher
