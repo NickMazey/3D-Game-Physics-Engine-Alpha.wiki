@@ -132,6 +132,7 @@ Is the child of another entity and can create an entity with a velocity or cast 
 
 - (Inherited from Entity)
 - ammo - int - The amount of ammo this launcher has
+- damage - int - the amount of damage the projectile from this launcher would do if it hit an entity
 - magazineSize - int - The size of one magazine for this launcher
 - loadedAmmo - int - The amount of ammo in the magazine for this launcher
 - isHitScan - boolean - whether this should cast a ray or create an entity
