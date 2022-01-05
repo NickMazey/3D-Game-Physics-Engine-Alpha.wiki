@@ -117,7 +117,7 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 - passesThrough(other,x,y,z) - boolean - check whether or not this entity would pass through another entity after x,y, and z have been applied (updated [1](#29-11-21))
 
 
-## ProjectileLauncher
+## ProjectileLauncher (updated [1](#5-1-22))
 
 ### What:
 
@@ -130,12 +130,18 @@ Is the child of another entity and can create an entity with a velocity or cast 
 ### Variables:
 
 - <Inherited from Entity>
+- ammo - int - The amount of ammo this launcher has
+- magazineSize - int - The size of one magazine for this launcher
+- loadedAmmo - int - The amount of ammo in the magazine for this launcher
 - isHitScan - boolean - whether this should cast a ray or create an entity
+- velocity - int[3] - the speed the projectile launched by this launcher should move at
 - projectile - Entity - the projectile this projectile launcher should create, null if hitscan
+- shootOffX/Y/Z - int - the offset from the x,y and z co-ordiantes from this launcher that it should shoot from
+- lastHit - *Entity - the entity last hit by this projectile launcher
 
 ### Methods: 
-
-- Fire - void - "fires" the projectile or casts the ray for this launcher
+- reload - void - reloads the magazine with ammo
+- Fire - boolean - "fires" the projectile or casts the ray for this launcher, returns if it would hit anything
 - findFirstCollision(world) - entity - lists the first entity that the ray would collide with, requires hitscan
 - findCollisions(world) - list(entity) - lists the entities that the ray would pass through, requires hitscan 
 
@@ -205,3 +211,6 @@ How it renders objects is outside of the scope at this stage and depends on the 
 
 ## 15-12-21
 - added distance to method to entity
+
+## 5-1-22
+- added variables and methods for projectile launcher
