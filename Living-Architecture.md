@@ -117,7 +117,8 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 - passesThrough(other,x,y,z) - boolean - check whether or not this entity would pass through another entity after x,y, and z have been applied (updated [1](#29-11-21))
 
 
-## ProjectileLauncher (updated [1](#5-1-22))
+## ProjectileLauncher
+(updated [1](#5-1-22))
 
 ### What:
 
