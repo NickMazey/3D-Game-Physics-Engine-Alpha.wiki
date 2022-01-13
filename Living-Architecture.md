@@ -143,7 +143,7 @@ Is the child of another entity and can create an entity with a velocity or cast 
 
 ### Methods: 
 - reload - void - reloads the magazine with ammo
-- Fire(list(entity)) - boolean - "fires" the projectile or casts the ray for this launcher, returns if it would hit anything
+- Fire(list(entity)) - boolean - "fires" the projectile or casts the ray for this launcher, returns if it successfully fired
 - hasHit - boolean - whether or not the launched projectile has hit anything yet, requires not hitscan
 - findFirstCollision(list(entity)) - entity - lists the first entity that the ray would collide with, requires hitscan
 - findCollisions(list(entity)) - list(entity) - lists the entities that the ray would pass through, requires hitscan 
@@ -220,3 +220,4 @@ How it renders objects is outside of the scope at this stage and depends on the 
 
 ## 13-1-22
 - changed fire and find collisions to require being passed a list of entities rather than a world
+- changed fire return to whether or not it fired rather than if it hit anything
