@@ -118,7 +118,7 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 
 
 ## ProjectileLauncher
-(updated [1](#5-1-22))
+(updated [1](#5-1-22)[2](#13-1-22))
 
 ### What:
 
@@ -143,10 +143,10 @@ Is the child of another entity and can create an entity with a velocity or cast 
 
 ### Methods: 
 - reload - void - reloads the magazine with ammo
-- Fire - boolean - "fires" the projectile or casts the ray for this launcher, returns if it would hit anything
+- Fire(list(entity)) - boolean - "fires" the projectile or casts the ray for this launcher, returns if it would hit anything
 - hasHit - boolean - whether or not the launched projectile has hit anything yet, requires not hitscan
-- findFirstCollision(world) - entity - lists the first entity that the ray would collide with, requires hitscan
-- findCollisions(world) - list(entity) - lists the entities that the ray would pass through, requires hitscan 
+- findFirstCollision(list(entity)) - entity - lists the first entity that the ray would collide with, requires hitscan
+- findCollisions(list(entity)) - list(entity) - lists the entities that the ray would pass through, requires hitscan 
 
 
 
@@ -217,3 +217,6 @@ How it renders objects is outside of the scope at this stage and depends on the 
 
 ## 5-1-22
 - added variables and methods for projectile launcher
+
+## 13-1-22
+- changed fire and find collisions to require being passed a list of entities rather than a world
