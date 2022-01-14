@@ -118,7 +118,7 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 
 
 ## ProjectileLauncher
-(updated [1](#5-1-22)[2](#13-1-22))
+(updated [1](#5-1-22)[2](#13-1-22)[2](#14-1-22))
 
 ### What:
 
@@ -131,15 +131,15 @@ Is the child of another entity and can create an entity with a velocity or cast 
 ### Variables:
 
 - (Inherited from Entity)
-- ammo - int - The amount of ammo this launcher has
-- damage - int - the amount of damage the projectile from this launcher would do if it hit an entity
-- magazineSize - int - The size of one magazine for this launcher
-- loadedAmmo - int - The amount of ammo in the magazine for this launcher
+- ammo - int - The amount of ammo this launcher has (if negative number is given then set to -1, if -1 then infinite ammo)
+- damage - int - the amount of damage the projectile from this launcher would do if it hit an entity (can't be negative, if less than 0 set to 0)
+- magazineSize - int - The size of one magazine for this launcher (can't be negative)
+- loadedAmmo - int - The amount of ammo in the magazine for this launcher (should initialise to mag size)
 - isHitScan - boolean - whether this should cast a ray or create an entity
 - velocity - int[3] - the speed the projectile launched by this launcher should move at
-- projectile - Entity - the projectile this projectile launcher should create, null if hitscan
-- shootOffX/Y/Z - int - the offset from the x,y and z co-ordiantes from this launcher that it should shoot from
-- lastHit - *Entity - the entity last hit by this projectile launcher
+- projectile - Entity - the projectile this projectile launcher should create, empty entity if hitscan
+- shootOffX/Y/Z - int - the offset from the x,y and z co-ordiantes from this launcher that it should shoot from (should initialise to 0)
+- lastHit - *Entity - the entity last hit by this projectile launcher (should initialise to this)
 
 ### Methods: 
 - reload - void - reloads the magazine with ammo
@@ -221,3 +221,6 @@ How it renders objects is outside of the scope at this stage and depends on the 
 ## 13-1-22
 - changed fire and find collisions to require being passed a list of entities rather than a world
 - changed fire return to whether or not it fired rather than if it hit anything
+
+## 14-1-22
+- added some defaults for projectile launcher's values
