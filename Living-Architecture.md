@@ -136,7 +136,7 @@ Is the child of another entity and can create an entity with a velocity or cast 
 - magazineSize - int - The size of one magazine for this launcher (can't be negative)
 - loadedAmmo - int - The amount of ammo in the magazine for this launcher (should initialise to mag size)
 - isHitScan - boolean - whether this should cast a ray or create an entity
-- velocity - int[3] - the speed the projectile launched by this launcher should move at
+- velocity - int[3] - the speed the projectile launched by this launcher should move at (all 0 if hitscan, the x,y, and z co-ords of the projectile otherwise)
 - projectile - Entity - the projectile this projectile launcher should create, empty entity if hitscan
 - shootOffX/Y/Z - int - the offset from the x,y and z co-ordiantes from this launcher that it should shoot from (should initialise to 0)
 - lastHit - *Entity - the entity last hit by this projectile launcher (should initialise to this)
