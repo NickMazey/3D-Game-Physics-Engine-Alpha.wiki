@@ -118,7 +118,7 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 
 
 ## ProjectileLauncher
-(updated [1](#5-1-22)[2](#13-1-22)[2](#14-1-22))
+(updated [1](#5-1-22) [2](#13-1-22) [3](#14-1-22))
 
 ### What:
 
