@@ -106,6 +106,8 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 
 - doLook(x,y) - void - update the x and y look angles by x and y ([updated](#8-11-21))
 
+- doTick() - void - performs doLook() and doMove() of this entity and any other behaviour that should happen in a game tick ([updated](#27-1-22))
+
 - distToOther{X,Y,Z}(other) - int - distance between this entity and another ([updated](#15-12-21))
 
 - setPosRelativeTo(entity, x,y,z) - sets the position of this entity relative to the position of another entity + x,y, and z respectively 
@@ -224,3 +226,6 @@ How it renders objects is outside of the scope at this stage and depends on the 
 
 ## 14-1-22
 - added some defaults for projectile launcher's values
+
+## 27-1-22
+- added doTick() method to Entity
