@@ -120,7 +120,7 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 
 
 ## ProjectileLauncher
-(updated [1](#5-1-22) [2](#13-1-22) [3](#14-1-22))
+(updated [1](#5-1-22) [2](#13-1-22) [3](#14-1-22) [4](#27-1-22))
 
 ### What:
 
@@ -140,6 +140,7 @@ Is the child of another entity and can create an entity with a velocity or cast 
 - isHitScan - boolean - whether this should cast a ray or create an entity
 - velocity - int[3] - the speed the projectile launched by this launcher should move at (all 0 if hitscan, the x,y, and z co-ords of the projectile otherwise)
 - projectile - Entity - the projectile this projectile launcher should create, empty entity if hitscan
+- activeProjectile - Entity* - the projectile this projectilelauncher has fired, set to itself if it hasn't fired or if the projectile has hit something
 - shootOffX/Y/Z - int - the offset from the x,y and z co-ordiantes from this launcher that it should shoot from (should initialise to 0)
 - lastHit - *Entity - the entity last hit by this projectile launcher (should initialise to this)
 
@@ -229,3 +230,4 @@ How it renders objects is outside of the scope at this stage and depends on the 
 
 ## 27-1-22
 - added doTick() method to Entity
+- added activeProjectile variable to projectilelauncher
