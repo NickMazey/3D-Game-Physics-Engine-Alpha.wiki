@@ -4,3 +4,26 @@
 
 - I need to make more concise issues.
 - I need to write tests before writing code.
+
+# Sprint 2 (unfinished):
+
+## What needs improving?
+
+- I need to make sprints substantially smaller in scope and consider how long I have for them OR I need to change to an approach which doesn't have set due times (which I think is more appropriate for this project as it is a personal project for enjoyment)
+- I need to use this process:
+  - Plan what a component should do broadly
+  - Plan how a sub-component of this component should work
+  - Ensure the 
+component has everything it needs to write this sub-component
+  - Once I've defined the component, start planning what tests I need for different scenarios
+  - Once I've figured out the blocks of tests, write skeleton tests for every test I need to complete that block
+  - Start filling out those skeletons one by one
+  - Go to the next block and repeat
+  - Once I've written all of the tests, figure out what blocks of code I need to define to have the tests run without throwing compiler errors and write skeletons of those
+  - Once those are written, write code so the tests pass one block at a time (and test by test within that block)
+  - Once all these tests past, check coverage to ensure the tests cover everything that is needed
+  - This *should* result in the component being finished
+- This process has three main phases which *could* be used as sprint boundaries, these phases being:
+  - Planning
+  - Writing Tests
+  - Ensuring Tests pass and are comprehensive
