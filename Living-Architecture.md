@@ -120,7 +120,7 @@ Entities have a co-ordinate position (x,y,z) and hitbox that defines their posit
 
 
 ## ProjectileLauncher
-(updated [1](#5-1-22) [2](#13-1-22) [3](#14-1-22) [4](#27-1-22))
+(updated [1](#5-1-22) [2](#13-1-22) [3](#14-1-22) [4](#27-1-22) [5](29-1-22))
 
 ### What:
 
@@ -147,7 +147,7 @@ Is the child of another entity and can create an entity with a velocity or cast 
 ### Methods: 
 - reload - void - reloads the magazine with ammo
 - Fire(list(entity)) - boolean - "fires" the projectile or casts the ray for this launcher, returns if it successfully fired
-- hasHit - boolean - whether or not the launched projectile has hit anything yet, requires not hitscan
+- hasHit - boolean - whether or not the launched projectile has hit anything yet
 - findFirstCollision(list(entity)) - entity - lists the first entity that the ray would collide with, requires hitscan
 - findCollisions(list(entity)) - list(entity) - lists the entities that the ray would pass through, requires hitscan 
 
@@ -231,3 +231,6 @@ How it renders objects is outside of the scope at this stage and depends on the 
 ## 27-1-22
 - added doTick() method to Entity
 - added activeProjectile variable to projectilelauncher
+
+## 29-1-22
+- changed hasHit() to change based on if the projectilelauncher hit anything when it was fired last
