@@ -1,3 +1,33 @@
+# Developer Diary 2 : Entity Part 2 (W.I.P)
+_31/1/22_
+
+Hello hello! It's been a while (still working on the project), but I am finally back with another developer diary for this engine. In this diary, I'm going to discuss entities as they are, projectilelaunchers, and testing. Considering how long it's been, this will probably wind up being a long diary.
+
+## Entities
+
+As was mentioned in the last diary, Entities are the base unit of the game engine and, as such, will probably end up being the most complex component. Since the last sprint/DD, I have added rotation collision and collision prediction tests, a method to check if an entity would pass through another and tests for that, entity physics (gravity, friction), entity hp and methods to check for distance between entities.
+
+This means that Entities are now at a reasonably mature stage in their development, and now don't need many changes going forward unless I want to add features to the engine (such as more complex hitboxes).
+
+## Projectile Launchers
+
+As a special type of Entity, Projectile Launchers are another important tool for the development of this engine. Projectile Launchers are the weapons of this engine, with variables for their ammunition, magazine size, projectile, damage, whether or not they're hitscan, shoot offsets, projectile velocities, and everything else derived from entities. With these variables, Projectile Launchers can either fire out a line (hitscan) or fire out a projectile (non-hitscan) and figure out what entities it would hit. 
+
+At the moment, Projectile Launchers function as I want them to, but they probably aren't as efficient as they could be and will probably require optimisation in the future.
+
+## Testing
+
+As this was the longest and largest sprint so far, it shouldn't be much of a surprise that a lot has changed on the testing front. At the start of the sprint, I focussed on getting code coverage to work using the g++ profiling tools combined with visualisation tool gcovr (a python version of gcov). After, quite a bit of trial and error, I managed to get these code coverage reports to automatically generate and be uploaded to the action artefacts on GitHub.
+
+<p align="center"> <img src = "https://github.com/NickMazey/3D-Game-Physics-Engine-Alpha/blob/main/diary_images/diary_1/diary2im0.png" /> </p>
+<p align ="center"><i>Code coverage from latest action run, pretty neat</i></p>
+
+With the code coverage reports working, I was able to find what parts of Entity I hadn't written tests for and diagnose exactly what parts of my code were actually being used, allowing me to make more tests (and better tests at that). And make more tests I did. Since the last sprint, the number of tests has exploded from 117 to 321, with 241 for Entity alone. With this volume of tests and the amount of data I have on why each test passes / fails, I am fairly confident that entity and projectile launcher function well enough to continue with the rest of the project.
+
+
+
+
+
 # Developer Diary 1 : Entity Part 1
 _22/11/21_
 
