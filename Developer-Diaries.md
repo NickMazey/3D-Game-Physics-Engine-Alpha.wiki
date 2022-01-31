@@ -1,4 +1,4 @@
-# Developer Diary 2 : Entity Part 2 (W.I.P)
+# Developer Diary 2 : Entity Part 2
 _31/1/22_
 
 Hello hello! It's been a while (still working on the project), but I am finally back with another developer diary for this engine. In this diary, I'm going to discuss entities as they are, projectilelaunchers, and testing. Considering how long it's been, this will probably wind up being a long diary.
@@ -23,6 +23,8 @@ As this was the longest and largest sprint so far, it shouldn't be much of a sur
 <p align ="center"><i>Code coverage from latest action run, pretty neat</i></p>
 
 With the code coverage reports working, I was able to find what parts of Entity I hadn't written tests for and diagnose exactly what parts of my code were actually being used, allowing me to make more tests (and better tests at that). And make more tests I did. Since the last sprint, the number of tests has exploded from 117 to 321, with 241 for Entity alone. With this volume of tests and the amount of data I have on why each test passes / fails, I am fairly confident that entity and projectile launcher function well enough to continue with the rest of the project.
+
+And with that, I'm ending this sprint's developer diary! This sprint took a lot longer to complete than I had hoped and in future I'm going to make sprints with much lighter workloads so that I can strike a nice balance between having enough to do for it to be engaging without having so much to do that it takes me 2 months to get everything working. Also, with the code coverage tools and better established automated testing, I should hopefully be able to develop the next components faster. Thanks for reading, and I hope I get around to making the next dev diary sooner.
 
 
 
