@@ -1,15 +1,9 @@
-# Sprint 1:
+# Sprint 2 :
 
 ## What needs improving?
 
-- I need to make more concise issues.
-- I need to write tests before writing code.
-
-# Sprint 2 (unfinished):
-
-## What needs improving?
-
-- I need to make sprints substantially smaller in scope and consider how long I have for them OR I need to change to an approach which doesn't have set due times (which I think is more appropriate for this project as it is a personal project for enjoyment)
+- I need to make sprints substantially smaller in scope and consider how long I have for them 
+- In order to reduce the scope, Milestones are going to be significant bodies of work that comprise of multiple sprints, while sprints will just be boards on GitHub
 - I need to use this process:
   - Plan what a component should do broadly
   - Plan how a sub-component of this component should work
@@ -27,3 +21,11 @@ component has everything it needs to write this sub-component
   - Planning
   - Writing Tests
   - Ensuring Tests pass and are comprehensive
+
+# Sprint 1:
+
+## What needs improving?
+
+- I need to make more concise issues.
+- I need to write tests before writing code.
+
