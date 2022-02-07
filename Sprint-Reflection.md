@@ -4,6 +4,7 @@
 
 - I need to make sprints substantially smaller in scope and consider how long I have for them 
 - In order to reduce the scope, Milestones are going to be significant bodies of work that comprise of multiple sprints, while sprints will just be boards on GitHub
+- I'm only going to do dev diaries once I've finished milestones, reducing the burden of writing one and ensuring they have more content
 - I need to use this process:
   - Plan what a component should do broadly
   - Plan how a sub-component of this component should work
