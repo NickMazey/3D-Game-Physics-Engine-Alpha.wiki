@@ -1,3 +1,12 @@
+# Sprint 3:
+
+What can I do with a week of on and off work?
+
+- I can probably finish making the style of the code from sprint 2 comply with google's guide
+- I can probably plan out the World class
+
+I'll leave it there, if this isn't enough work I can just finish the sprint early
+
 # Sprint 2:
 
 What do I need to do to finish the entity and projectile launcher?
