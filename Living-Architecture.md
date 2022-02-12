@@ -34,24 +34,40 @@ The server will achieve this through handling the execution of each tick, updati
 
 ## World
 
+(updated [1](#12-2-22))
+
 ### What:
 
-The world will be responsible for managing all of the objects in the game.
+An interface for representing a game world.
 
 ### How: 
 
-The world will achieve this by storing all of the objects in the game and applying their physics.
+The World will achieve this by storing all Entities in the game in a list in its most primitive form.
 
 ### Variables:
 
-- Objects - BSPTree? - collection of all of the entities the game is working with at a given time.
+- Objects - Set<Entity> - A list of all objects in the game world
+- Controllers - Set<Controller> - A list of controllers that the world reads from
 - gravity - int - default gravity of this world
 
 
 ### Methods:
 
+- processControllers() - void - reads inputs from controllers and responds accordingly
+
 - doTick() - void - performs an engine tick on each of the objects
+
 - validatePositions() - void - checks all of the objects in the world are in valid positions and updates them to be valid
+
+- addObject(Entity) - void - adds an Entity to the list of Objects
+
+- addController(Controller) - void - adds a controller to the list of controllers
+
+- removeController(Controller) - void - removes a controller from the list of controllers
+ 
+- removeObject(Entity) - void - removed an Entity from the list of Objects
+
+- getObjects() - Set<Entity> - returns the list of objects in this world.
 
 
 
@@ -235,3 +251,7 @@ How it renders objects is outside of the scope at this stage and depends on the 
 ## 29-1-22
 - changed hasHit() to change based on if the projectilelauncher hit anything when it was fired last
 - changed lookAngY to be locked between +- 90 degrees
+
+## 12-2-22
+- changed World to be an interface
+- added some default methods
