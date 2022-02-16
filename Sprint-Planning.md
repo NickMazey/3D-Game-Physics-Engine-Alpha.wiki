@@ -1,3 +1,29 @@
+# Sprint 4:
+
+Before making the ShooterWorld functional, what do I need?
+
+- The map struct
+- The player class
+- The team class
+
+Ok, what do these need?
+
+- Map :
+  - Nothing
+- Player:
+  - Controller
+- Team:
+  - Player
+
+Ok, so the things I need to start on before I make the ShooterWorld are (in order):
+
+- Map 
+- Controller
+- Player
+- Team
+
+Cool, this sprint can be dedicated to making the Map then.
+
 # Sprint 3:
 
 What can I do with a week of on and off work?
