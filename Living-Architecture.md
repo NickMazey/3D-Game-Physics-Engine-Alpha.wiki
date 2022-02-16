@@ -67,7 +67,7 @@ The World will achieve this by storing all Entities in the game in a list in its
  
 - removeObject(Entity) - void - removed an Entity from the list of Objects
 
-- getObjects() - Set<Entity> - returns the list of objects in this world.
+- getObjects() - Set(Entity) - returns the list of objects in this world.
 
 
 
@@ -86,7 +86,7 @@ The ShooterWorld will work by being a World that has teams, scores, a map, round
 
 ### Variables:
 
-- Teams - Set<Team> - A list of the teams in the world
+- Teams - Set(Team) - A list of the teams in the world
 
 - ScoreLimit - int - the score that needs to be reached before the game is won. If <=0 then the game goes forever.
 
@@ -96,7 +96,7 @@ The ShooterWorld will work by being a World that has teams, scores, a map, round
 
 - LastTick - time_t - the time the last tick was, used to update the in game timer (update to current time if set to 0)
 
-- Level - Set<Entity> - The level that the players are playing in, all of these objects should have no physics
+- Level - Set(Entity) - The level that the players are playing in, all of these objects should have no physics
 
 - PlayerHP - int - how much hp each player starts with
 
@@ -134,7 +134,7 @@ The ShooterWorld will work by being a World that has teams, scores, a map, round
  
 - removeObject(Entity) - void - removed an Entity from the list of Objects. (Unchanged)
 
-- getObjects() - Set<Entity> - returns the list of objects in this world. (Unchanged)
+- getObjects() - Set(Entity) - returns the list of objects in this world. (Unchanged)
 
 
 ### Auxiliary Classes:
