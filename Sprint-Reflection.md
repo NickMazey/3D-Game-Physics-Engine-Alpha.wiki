@@ -1,3 +1,9 @@
+# Sprint 3 :
+
+## What needs improving?
+
+- I think this sprint was pretty good, the work I needed to do was bounded and defined reasonably well.
+
 # Sprint 2 :
 
 ## What needs improving?
