@@ -100,6 +100,7 @@ The ShooterWorld will work by being a World that has teams, scores, a map, round
 
 - PlayerHP - int - how much hp each player starts with
 
+- Map - Map - the map this world uses to reset
 
 ### Methods:
 
