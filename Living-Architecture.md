@@ -71,6 +71,85 @@ The World will achieve this by storing all Entities in the game in a list in its
 
 
 
+## ShooterWorld
+
+(updated [1](#16-2-22))
+
+### What:
+
+An implementation of World to represent a shooter game.
+
+### How: 
+
+The ShooterWorld will work by being a World that has teams, scores, a map, rounds, and logic for how these interact.
+
+
+### Variables:
+
+- Teams - Set<Team> - A list of the teams in the world
+
+- ScoreLimit - int - the score that needs to be reached before the game is won. If <=0 then the game goes forever.
+
+- RoundTimeLimit - int - the maximum time that a round can take (in ms) if this is <=0 then the round goes until all players on a team are dead
+
+- RoundTime - int - how long the round has been going for (in ms)
+
+- LastTick - time_t - the time the last tick was, used to update the in game timer (update to current time if set to 0)
+
+- Level - Set<Entity> - The level that the players are playing in, all of these objects should have no physics
+
+- PlayerHP - int - how much hp each player starts with
+
+
+### Methods:
+
+- LoadMap(Map) - void - creates the world using the map as a template. To be used when starting a game or resetting after a round.
+
+- roundOver() - boolean - checks if the round is over. A round can be over if a team wins the round (killing the enemy team) or the timer expires.
+
+- roundWinner() - Team - returns the team that won the round, if it has been won. Returns nullptr if the round hasn't been won by either team.
+
+- gameOver() - boolean - whether or not the game has ended. This happens if the score limit is reached by a team.
+
+- gameWinner() - Team - returns the team that won the game, if the game has been won. Returns nullptr otherwise.
+
+- newRound() - void - resets the game world, setting all players to the start positions and resetting their HP. Should also reset controller inputs. 
+
+- tickPlayers() - void - updates players using input from the controllers. Starts by firing any projectilelaunchers (checking for collisions as it does), then validating player movements, and performing player movement.
+
+
+### Method Implementations:
+
+- processControllers() - void - reads the controllers and updates their corresponding players
+
+- doTick() - void - performs an engine tick on each of the players. The objects in level won't need to tick. Updates the level time by adding the difference between the last tick and the current time to roundtime. 
+
+- validatePositions() - void - checks all of the players in the world's positions are valid. If not, updates them. Entities in level are allowed to overlap as they are terrain.
+
+- addObject(Entity) - void - adds an Entity to the list of Objects. (Unchanged)
+
+- addController(Controller) - void - adds a controller to the list of controllers. (Unchanged)
+
+- removeController(Controller) - void - removes a controller from the list of controllers. (Unchanged)
+ 
+- removeObject(Entity) - void - removed an Entity from the list of Objects. (Unchanged)
+
+- getObjects() - Set<Entity> - returns the list of objects in this world. (Unchanged)
+
+
+### Auxiliary Classes:
+
+- Player - Class/Struct - represents a player. This class has a corresponding controller, entity (the player's character), a projectielauncher (active weapon), and a list (inventory) of projectilelaunchers(the player's weapons). Needs to only allow input if the player has above 0 HP.
+
+- Team - Class/Struct - represents a team. This class has a maximum team size, set of players (the team), a score, and methods for adding players to the team. NOTE: Players in the same team should have each other as ghosts.
+
+- Map - Class/Struct - represents a map to be loaded. Contains all of the entities to be loaded, with entities for the floors, walls etc having no physics and players having physics and projectilelaunchers as children (projectilelaunchers should probably not be solid). Needs to have a variable for the dividing line (X or Z) to determine whether teams are grouped by their X or Z values.
+
+
+
+
+
+
 
 ## Entity
 
@@ -255,3 +334,6 @@ How it renders objects is outside of the scope at this stage and depends on the 
 ## 12-2-22
 - changed World to be an interface
 - added some default methods
+
+## 16-2-22
+- created ShooterWorld class, along with auxiliary classes
