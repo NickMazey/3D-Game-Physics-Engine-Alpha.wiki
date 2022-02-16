@@ -113,7 +113,7 @@ The ShooterWorld will work by being a World that has teams, scores, a map, round
 
 - gameWinner() - Team - returns the team that won the game, if the game has been won. Returns nullptr otherwise.
 
-- newRound() - void - resets the game world, setting all players to the start positions and resetting their HP. Should also reset controller inputs. 
+- newRound() - void - resets the game world and timer, setting all players to the start positions and resetting their HP. Should also reset controller inputs. 
 
 - tickPlayers() - void - updates players using input from the controllers. Starts by firing any projectilelaunchers (checking for collisions as it does), then validating player movements, and performing player movement.
 
