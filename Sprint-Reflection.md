@@ -1,6 +1,6 @@
 # Sprint 4 :
 
-# What needs improving?
+## What needs improving?
 
 - This sprint was very short, but I think that's just because map was a struct. The upcoming sprints for controller, player, and team will be longer. Also, short sprints aren't a bad thing per se, just as long as they have a reasonable amount of work prescribed.
 
