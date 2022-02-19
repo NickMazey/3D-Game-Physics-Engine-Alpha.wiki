@@ -1,3 +1,7 @@
+# Sprint 5:
+
+The map is done, time to work on the player class
+
 # Sprint 4:
 
 Before making the ShooterWorld functional, what do I need?
