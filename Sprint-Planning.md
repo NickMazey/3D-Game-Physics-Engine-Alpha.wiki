@@ -1,6 +1,6 @@
 # Sprint 5:
 
-The map is done, time to work on the player class
+The map is done, time to work on the controller interface
 
 # Sprint 4:
 
