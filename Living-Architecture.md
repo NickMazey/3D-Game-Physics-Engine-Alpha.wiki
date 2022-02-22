@@ -271,8 +271,6 @@ This interface will provide methods to get the user's input in the form of an en
 
 - ScaledAction - Struct - a struct that has an action and its scale.
 
-
-
 ### Variables:
 
 - actions - Set(ScaledAction) - actions performed by this controller since it was last queried.
@@ -288,6 +286,33 @@ This interface will provide methods to get the user's input in the form of an en
 - reset() - void - empties this controller's set of actions
 
 
+
+
+
+## MockController
+
+
+### What:
+
+An implementation of the controller interface for testing to fake a controller
+
+### How: 
+
+This class works by having the user call the performAction method on the controller to make it update.
+
+### Variables:
+
+- *inherited from controller*
+
+### Methods:
+
+- update() - void - does nothing
+
+- getActions() - Set(ScaledAction) - (unchanged)
+
+- performAction(Action, scale) - void - (unchanged)
+
+- reset() - void - (unchanged)
 
 
 
@@ -359,3 +384,4 @@ How it renders objects is outside of the scope at this stage and depends on the 
 
 ## 22-2-22
 - changed definition of the Controller interface
+- made MockController class
