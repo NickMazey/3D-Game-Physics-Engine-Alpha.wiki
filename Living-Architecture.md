@@ -253,6 +253,8 @@ Is the child of another entity and can create an entity with a velocity or cast 
 
 ## Controller
 
+(updated [1](
+
 [Useful](https://docs.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-getasynckeystate)
 
 ### What:
@@ -346,3 +348,6 @@ How it renders objects is outside of the scope at this stage and depends on the 
 
 ## 16-2-22
 - created ShooterWorld class, along with auxiliary classes
+
+## 22-2-22
+- changed definition of the Controller interface
