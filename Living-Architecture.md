@@ -257,21 +257,29 @@ Is the child of another entity and can create an entity with a velocity or cast 
 
 ### What:
 
-An interface for creating controllers to update entities in the game world
+An interface for taking user input
 
 ### How: 
 
-has an entity that it points to that it can update the vector of
+This interface will provide methods to get the user's input in the form of an enumerated value.
 
-### Variables:
+### Auxiliary Classes:
 
-- entity - Entity - the entity that is being controlled by this controller
+- Action - Enum - represents all of the actions the user can take. (WALK_FORWARD,WALK_BACKWARDS,WALK_LEFT,WALK_RIGHT,JUMP, LOOK_LEFT,LOOK_RIGHT,LOOK_UP,LOOK_DOWN,SHOOT,RELOAD,SWAP_WEAPON_UP,SWAP_WEAPON_DOWN) for some of these actions, magnitude is irrelevant. 
 
 ### Methods:
 
-- updateEntity(x,y,z) - void - updates the entity's movement vector
+- update() - void - takes input and updates the controller
 
-- updateEntityLook(x,y,z) - void - updates the entity's look vector
+- getActions() - Set(tuple(Action,double)) - returns the actions performed by this controller and their magnitude. This set should be emptied every time this method is called. Each tuple represents an action and its magnitude.
+
+- performAction(Action, magnitude) - void - makes this controller add the passed action to its list of actions
+
+- reset() - void - empties this controller's set of actions
+
+
+
+
 
 
 
