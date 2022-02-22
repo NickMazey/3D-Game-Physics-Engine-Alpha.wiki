@@ -253,7 +253,7 @@ Is the child of another entity and can create an entity with a velocity or cast 
 
 ## Controller
 
-(updated [1](
+(updated [1])
 
 [Useful](https://docs.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-getasynckeystate)
 
@@ -269,11 +269,16 @@ This interface will provide methods to get the user's input in the form of an en
 
 - Action - Enum - represents all of the actions the user can take. (kWalkForward,kWalkBackwards,kWalkLeft,kWalkRight,kJump, kLookLeft,kLookRight,kLookUp,kLookDown,kShoot,kReload,kSwapWeaponUp,kSwapWeaponDown) for some of these actions, magnitude is irrelevant. 
 
+
+### Variables:
+
+- actions - Set(tuple(Action,double)) - actions performed by this controller since it was last queried. Each tuple represents an action and its scale.
+
 ### Methods:
 
 - update() - void - takes input and updates the controller
 
-- getActions() - Set(tuple(Action,double)) - returns the actions performed by this controller and their magnitude. This set should be emptied every time this method is called. Each tuple represents an action and its magnitude.
+- getActions() - Set(tuple(Action,double)) - returns the actions performed by this controller and their magnitude. This set should be emptied every time this method is called. 
 
 - performAction(Action, magnitude) - void - makes this controller add the passed action to its list of actions
 
