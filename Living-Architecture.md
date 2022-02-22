@@ -267,7 +267,10 @@ This interface will provide methods to get the user's input in the form of an en
 
 ### Auxiliary Classes:
 
-- Action - Enum - represents all of the actions the user can take. (kWalkForward,kWalkBackwards,kWalkLeft,kWalkRight,kJump, kLookLeft,kLookRight,kLookUp,kLookDown,kShoot,kReload,kSwapWeaponUp,kSwapWeaponDown) for some of these actions, magnitude is irrelevant. 
+- Action - Enum - represents all of the actions the user can take. (kWalkForward,kWalkBackwards,kWalkLeft,kWalkRight,kJump, kLookLeft,kLookRight,kLookUp,kLookDown,kShoot,kReload,kSwapWeaponUp,kSwapWeaponDown) for some of these actions, scale is irrelevant. 
+
+- ScaledAction - Struct - a struct that has an action and its scale.
+
 
 
 ### Variables:
