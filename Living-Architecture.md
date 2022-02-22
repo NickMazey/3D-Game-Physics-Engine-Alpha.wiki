@@ -275,15 +275,15 @@ This interface will provide methods to get the user's input in the form of an en
 
 ### Variables:
 
-- actions - Set(tuple(Action,double)) - actions performed by this controller since it was last queried. Each tuple represents an action and its scale.
+- actions - Set(ScaledAction) - actions performed by this controller since it was last queried.
 
 ### Methods:
 
 - update() - void - takes input and updates the controller
 
-- getActions() - Set(tuple(Action,double)) - returns the actions performed by this controller and their magnitude. This set should be emptied every time this method is called. 
+- getActions() - Set(ScaledAction) - returns the actions performed by this controller and their magnitude. This set should be emptied every time this method is called. 
 
-- performAction(Action, magnitude) - void - makes this controller add the passed action to its list of actions
+- performAction(Action, scale) - void - makes this controller add the passed action to its list of actions
 
 - reset() - void - empties this controller's set of actions
 
