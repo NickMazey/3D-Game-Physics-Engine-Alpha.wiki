@@ -1,3 +1,7 @@
+# Sprint 6:
+
+The controller is now usable, but there are some issues with my project. This sprint will be focused on fixing them.
+
 # Sprint 5:
 
 The map is done, time to work on the controller interface
