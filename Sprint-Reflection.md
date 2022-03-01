@@ -1,3 +1,11 @@
+# Sprint 6:
+
+## What needs improving?
+
+- I think this sprint was a bit short, but that's ok. It also gave me time to research how google produces their own software (such as the gtest suite), which I will use to inform how the project changes.
+- The change I'm going to make from looking at google is collating all of the files in "logic" into two files, logic.h and logic.cc respectively. I'm not going to make this change until I am satisfied that the logic component of the engine is reasonably feature complete (even if slow / has minor bugs)
+
+
 # Sprint 5:
 
 ## What needs improving?
