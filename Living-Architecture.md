@@ -140,7 +140,7 @@ The ShooterWorld will work by being a World that has teams, scores, a map, round
 
 ### Auxiliary Classes:
 
-- Player - Class/Struct - represents a player. This class has a corresponding controller, entity (the player's character), a projectielauncher (active weapon), and a list (inventory) of projectilelaunchers(the player's weapons). Needs to only allow input if the player has above 0 HP.
+- Player - Struct - represents a player. This struct has a corresponding controller, entity (the player's character), a projectielauncher (active weapon), and a list (inventory) of projectilelaunchers(the player's weapons).
 
 - Team - Class/Struct - represents a team. This class has a maximum team size, set of players (the team), a score, and methods for adding players to the team. NOTE: Players in the same team should have each other as ghosts.
 
@@ -388,3 +388,4 @@ How it renders objects is outside of the scope at this stage and depends on the 
 
 #2-3-22
 - changed the tickplayers method to read controller inputs
+- changed the player class into a struct. The player makes more sense as a struct because it allows for input handling to be done entirely within the world, so that players aren't as implementation-dependent.
