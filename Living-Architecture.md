@@ -73,7 +73,7 @@ The World will achieve this by storing all Entities in the game in a list in its
 
 ## ShooterWorld
 
-(updated [1](#16-2-22))
+(updated [1](#16-2-22) [2](#2-3-22))
 
 ### What:
 
@@ -116,7 +116,7 @@ The ShooterWorld will work by being a World that has teams, scores, a map, round
 
 - newRound() - void - resets the game world and timer, setting all players to the start positions and resetting their HP. Should also reset controller inputs. 
 
-- tickPlayers() - void - updates players using input from the controllers. Starts by firing any projectilelaunchers (checking for collisions as it does), then validating player movements, and performing player movement.
+- tickPlayers() - void - updates all of the players in the world. Starts by processing all of the controllers and updating their players, then firing any projectilelaunchers to be fired (checking for collisions as it does), then validating player movements, and performing player movement.
 
 
 ### Method Implementations:
@@ -385,3 +385,6 @@ How it renders objects is outside of the scope at this stage and depends on the 
 ## 22-2-22
 - changed definition of the Controller interface
 - made MockController class
+
+#2-3-22
+- changed the tickplayers method to read controller inputs
