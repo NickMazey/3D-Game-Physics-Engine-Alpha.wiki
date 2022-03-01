@@ -1,3 +1,7 @@
+# Sprint 7:
+
+The controller interface is usable, my project is reasonably formatted, now it's time to work on the Player class.
+
 # Sprint 6:
 
 The controller is now usable, but there are some issues with my project. This sprint will be focused on fixing them.
