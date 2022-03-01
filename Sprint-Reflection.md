@@ -1,3 +1,10 @@
+# Sprint 7:
+
+## What needs improving?
+
+- This sprint was far too short, mainly because I changed the player to a struct instead of a class
+- Before starting sprint 8, I need to spend more time planning the sprint's content while considering whether my specifications are suitable
+
 # Sprint 6:
 
 ## What needs improving?
