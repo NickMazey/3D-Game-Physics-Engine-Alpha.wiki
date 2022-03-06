@@ -1,3 +1,7 @@
+# Sprint 8:
+
+Now that the map and player structs have been made, it is time to work on the Team class. 
+
 # Sprint 7:
 
 The controller interface is usable, my project is reasonably formatted, now it's time to work on the Player class.
