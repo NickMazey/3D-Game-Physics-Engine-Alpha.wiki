@@ -1,3 +1,6 @@
+# Thermal Engine 
+#### (name to be used once the engine is feature-complete)
+
 ## Components:
 - [Server](#Server)
 - [World](#World)
