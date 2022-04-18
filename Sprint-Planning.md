@@ -1,3 +1,8 @@
+# Sprint 9:
+
+In past sprints, I have forgotten about making the world interface.
+This sprint will be about making the world interface in conjunction with the shooterworld class.
+
 # Sprint 8:
 
 Now that the map and player structs have been made, it is time to work on the Team class. 
