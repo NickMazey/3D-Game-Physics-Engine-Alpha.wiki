@@ -1,3 +1,12 @@
+# Sprint 8:
+
+## What needs improving?
+
+- I think this sprint was again rather short, but it needs to be considering how busy I have been with university work lately.
+- If I had more free time, I would sub-divide future sprints.
+- Because I have little time to work on this project however, small sprints like this allow me to easily pick up where I left off and not get overwhelmed by the amount of work I have left to do.
+
+
 # Sprint 7:
 
 ## What needs improving?
