@@ -389,6 +389,6 @@ How it renders objects is outside of the scope at this stage and depends on the 
 - changed definition of the Controller interface
 - made MockController class
 
-#2-3-22
+## 2-3-22
 - changed the tickplayers method to read controller inputs
 - changed the player class into a struct. The player makes more sense as a struct because it allows for input handling to be done entirely within the world, so that players aren't as implementation-dependent.
