@@ -76,7 +76,7 @@ The World will achieve this by storing all Entities in the game in a list in its
 
 ## ShooterWorld
 
-(updated [1](#16-2-22) [2](#2-3-22))
+(updated [1](#16-2-22) [2](#2-3-22) [3](#31-11-22))
 
 ### What:
 
@@ -93,11 +93,11 @@ The ShooterWorld will work by being a World that has teams, scores, a map, round
 
 - ScoreLimit - int - the score that needs to be reached before the game is won. If <=0 then the game goes forever.
 
-- RoundTimeLimit - int - the maximum time that a round can take (in ms) if this is <=0 then the round goes until all players on a team are dead
+- RoundTimeLimit - chrono milliseconds - the maximum time that a round can take (in ms) if this is <=0 then the round goes until all players on a team are dead
 
-- RoundTime - int - how long the round has been going for (in ms)
+- RoundTime - chrono milliseconds - how long the round has been going for (in ms)
 
-- LastTick - time_t - the time the last tick was, used to update the in game timer (update to current time if set to 0)
+- LastTick - chrono milliseconds - the time the last tick was, used to update the in game timer (update to current time if set to 0)
 
 - Level - Set(Entity) - The level that the players are playing in, all of these objects should have no physics
 
@@ -392,3 +392,6 @@ How it renders objects is outside of the scope at this stage and depends on the 
 ## 2-3-22
 - changed the tickplayers method to read controller inputs
 - changed the player class into a struct. The player makes more sense as a struct because it allows for input handling to be done entirely within the world, so that players aren't as implementation-dependent.
+
+## 23-11-22
+- Changed time in shooter world to use chrono milliseconds rather than ints and time_t
