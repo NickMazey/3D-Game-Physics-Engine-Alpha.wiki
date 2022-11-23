@@ -93,11 +93,11 @@ The ShooterWorld will work by being a World that has teams, scores, a map, round
 
 - ScoreLimit - int - the score that needs to be reached before the game is won. If <=0 then the game goes forever.
 
-- RoundTimeLimit - chrono milliseconds - the maximum time that a round can take (in ms) if this is <=0 then the round goes until all players on a team are dead
+- RoundTimeLimit - uint64 - the maximum time that a round can take (in ms) if this is <=0 then the round goes until all players on a team are dead
 
-- RoundTime - chrono milliseconds - how long the round has been going for (in ms)
+- RoundTime - uint64 - how long the round has been going for (in ms)
 
-- LastTick - chrono milliseconds - the time the last tick was, used to update the in game timer (update to current time if set to 0)
+- LastTick - uint64 - the time the last tick was, used to update the in game timer (update to current time if set to 0)
 
 - Level - Set(Entity) - The level that the players are playing in, all of these objects should have no physics
 
@@ -394,4 +394,4 @@ How it renders objects is outside of the scope at this stage and depends on the 
 - changed the player class into a struct. The player makes more sense as a struct because it allows for input handling to be done entirely within the world, so that players aren't as implementation-dependent.
 
 ## 23-11-22
-- Changed time in shooter world to use chrono milliseconds rather than ints and time_t
+- Changed time in shooter world to use uint64 rather than ints and time_t
