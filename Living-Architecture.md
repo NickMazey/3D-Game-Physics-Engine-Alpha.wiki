@@ -37,7 +37,7 @@ The server will achieve this through handling the execution of each tick, updati
 
 ## World
 
-(updated [1](#12-2-22))
+(updated [1](#12-2-22) [2](#25-11-22))
 
 ### What:
 
@@ -50,7 +50,6 @@ The World will achieve this by storing all Entities in the game in a list in its
 ### Variables:
 
 - Objects - Set<Entity> - A list of all objects in the game world
-- Controllers - Set<Controller> - A list of controllers that the world reads from
 - gravity - int - default gravity of this world
 
 
@@ -63,10 +62,6 @@ The World will achieve this by storing all Entities in the game in a list in its
 - validatePositions() - void - checks all of the objects in the world are in valid positions and updates them to be valid
 
 - addObject(Entity) - void - adds an Entity to the list of Objects
-
-- addController(Controller) - void - adds a controller to the list of controllers
-
-- removeController(Controller) - void - removes a controller from the list of controllers
  
 - removeObject(Entity) - void - removed an Entity from the list of Objects
 
@@ -137,10 +132,6 @@ The ShooterWorld will work by being a World that has teams, scores, a map, round
 - validatePositions() - void - checks all of the players in the world's positions are valid. If not, updates them. Entities in level are allowed to overlap as they are terrain.
 
 - addObject(Entity) - void - adds an Entity to the list of Objects. (Unchanged)
-
-- addController(Controller) - void - adds a controller to the list of controllers. (Unchanged)
-
-- removeController(Controller) - void - removes a controller from the list of controllers. (Unchanged)
  
 - removeObject(Entity) - void - removed an Entity from the list of Objects. (Unchanged)
 
@@ -404,3 +395,4 @@ How it renders objects is outside of the scope at this stage and depends on the 
 
 ## 25-11-22
 - Added move speed, jump speed, and air friction to shooter world
+- Removed list of controllers from world and shooterworld
