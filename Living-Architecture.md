@@ -76,7 +76,7 @@ The World will achieve this by storing all Entities in the game in a list in its
 
 ## ShooterWorld
 
-(updated [1](#16-2-22) [2](#2-3-22) [3](#31-11-22))
+(updated [1](#16-2-22) [2](#2-3-22) [3](#23-11-22) [4](#25-11-22))
 
 ### What:
 
@@ -104,6 +104,12 @@ The ShooterWorld will work by being a World that has teams, scores, a map, round
 - PlayerHP - int - how much hp each player starts with
 
 - Map - Map - the map this world uses to reset
+
+- MoveSpeed - int - the standard move speed for entities in this shooter world
+
+- JumpSpeed - int - the standard jump speed for entities in this shooter world
+
+- AirFriction - int - the amount to change each entity's x and z velocities towards zero every tick
 
 ### Methods:
 
@@ -395,3 +401,6 @@ How it renders objects is outside of the scope at this stage and depends on the 
 
 ## 23-11-22
 - Changed time in shooter world to use uint64 rather than ints and time_t
+
+## 25-11-22
+- Added move speed, jump speed, and air friction to shooter world
