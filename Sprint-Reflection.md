@@ -1,3 +1,10 @@
+# Sprint 9:
+
+## What needs improving?
+
+- As I have had dramatically less time to work on this project, future "sprints" will just be steps.
+- Outside of this, nothing particularly requires improvement
+
 # Sprint 8:
 
 ## What needs improving?
