@@ -71,7 +71,7 @@ The World will achieve this by storing all Entities in the game in a list in its
 
 ## ShooterWorld
 
-(updated [1](#16-2-22) [2](#2-3-22) [3](#23-11-22) [4](#25-11-22))
+(updated [1](#16-2-22) [2](#2-3-22) [3](#23-11-22) [4](#25-11-22) [5](#19-2-22))
 
 ### What:
 
@@ -106,6 +106,8 @@ The ShooterWorld will work by being a World that has teams, scores, a map, round
 
 - AirFriction - int - the amount to change each entity's x and z velocities towards zero every tick
 
+- Gravity - int - the amount to change each entity's y velocity by each tick if airborne
+
 ### Methods:
 
 - LoadMap(Map) - void - creates the world using the map as a template. To be used when starting a game or resetting after a round.
@@ -122,6 +124,9 @@ The ShooterWorld will work by being a World that has teams, scores, a map, round
 
 - tickPlayers() - void - updates all of the players in the world. Starts by processing all of the controllers and updating their players, then firing any projectilelaunchers to be fired (checking for collisions as it does), then validating player movements, and performing player movement.
 
+- UpdateMovement() - void - applies friction and gravity to entities' movement along with setting their look change to 0
+
+- EquipPlayer(Player,int) - void - Equips the given player with the projectile launcher in the corresponding slot
 
 ### Method Implementations:
 
@@ -396,3 +401,6 @@ How it renders objects is outside of the scope at this stage and depends on the 
 ## 25-11-22
 - Added move speed, jump speed, and air friction to shooter world
 - Removed list of controllers from world and shooterworld
+
+# 19-2-23
+- Added gravity, UpdateMovement, and EquipPlayer to shooter world
