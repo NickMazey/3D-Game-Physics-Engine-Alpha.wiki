@@ -1,3 +1,7 @@
+# Step 10:
+
+This step will be focused on developing the networking portion of the project
+
 # Sprint 9:
 
 In past sprints, I have forgotten about making the world interface.
